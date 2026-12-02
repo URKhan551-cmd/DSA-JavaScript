@@ -78,3 +78,25 @@ const n = cost.length;
   return dp[n];
 };
 
+// approach Space Complexity Optimization 
+
+function spaceOptimized (cost){
+
+  const n = cost.length;
+
+  let prev2 = 0;// dp[0]
+  let prev1 = 0;  // dp[1]
+
+  for(let i=2; i<=n; i++){
+   let step1 = prev1 + cost[i-1];
+
+  let step2 = prev2 + cost[i-2];
+
+    let current = Math.min(step1, step2);
+
+    prev2 = prev1;
+    prev1 = current;
+  }
+
+  return prev1;
+}
