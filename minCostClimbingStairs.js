@@ -26,3 +26,33 @@ if(i === 0 || i === 1) return 0;
 
   return solve(n)
 }
+
+
+// approach Memoization 
+// as an in memory cache.
+
+input : stairs index
+cache key : index
+cache value : minimum cost
+
+function memoization (cost){
+ const n = cost.length;
+
+  const dp = new Array(n + 1).fill(-1);
+function solve2(i){
+  if(i===0 || i===1) return 0;
+
+  if(dp[i] !== -1){
+    return dp[i];
+  }
+
+  let step1 = solve(i-1) + cost[i-1];
+  let step2 = solve(i-2) + cost[i-2];
+
+  dp[i] = Math.min(step1, step2);
+  return dp[i];
+}
+
+  return solve(n);
+}
+
