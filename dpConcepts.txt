@@ -32,3 +32,24 @@ Chapter	Pattern	Representative problems
 14	String DP	LCS, Edit Distance
 15	Interval DP	Matrix Chain Multiplication, Burst Balloons
 16	State-machine DP	Best Time to Buy and Sell Stock
+
+
+Phase 3: Advanced DP patterns
+Advanced engineering
+Chapter	Pattern	Representative problems
+17	DP on Trees	House Robber III, Tree Independent Set
+18	DP on DAGs / Graphs	Longest Path in DAG
+19	Bitmask DP	Traveling Salesperson Problem
+20	Digit DP	Count numbers satisfying digit constraints
+21	DP with Binary Search	Russian Doll Envelopes
+22	DP with Monotonic Queues / Deques	Sliding Window DP optimization
+23	Probability DP	Knight Probability in Chessboard
+
+
+24: DP with Bitsets and Advanced Optimization	Optimized subset-sum and related problems
+
+Phase 4: Engineering mastery
+Chapter	Topic	Outcome
+25	DP problem-solving architecture	Build a reusable DP toolkit and solve unseen problems
+
+We'll also study variations such as counting DP, minimum-cost DP, maximum-value DP, Boolean DP, and reconstruction of actual solutions throughout these chapters.
