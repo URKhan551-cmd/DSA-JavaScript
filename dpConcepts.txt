@@ -8,3 +8,13 @@
 8. Explain why the algorithm works, not just how to write it.
 
   
+phase 1:
+Understanding the Foundation / fundamentals 
+Chapter	Topic	What you'll understand
+1	DP fundamentals	What DP actually is and why it exists
+2	Recursion and call stacks	How recursive execution works
+3	Overlapping subproblems	Why normal recursion becomes expensive
+4	Memoization	Top-down DP and caching
+5	Tabulation	Bottom-up DP and dependency ordering
+6	Space optimization	Reducing memory consumption
+7	State and transition design	How to construct DP equations
