@@ -18,3 +18,17 @@ Chapter	Topic	What you'll understand
 5	Tabulation	Bottom-up DP and dependency ordering
 6	Space optimization	Reducing memory consumption
 7	State and transition design	How to construct DP equations
+
+
+phase 2::
+CORE DP Patterns.
+Chapter	Pattern	Representative problems
+8	1D DP	Climbing Stairs, House Robber
+9	Fibonacci-style DP	Tribonacci, Min Cost Climbing Stairs
+10	Grid / 2D DP	Unique Paths, Minimum Path Sum
+11	Knapsack 0/1	Partition Equal Subset Sum
+12	Unbounded Knapsack	Coin Change, Rod Cutting
+13	Subsequence DP	LIS, Maximum Sum Increasing Subsequence
+14	String DP	LCS, Edit Distance
+15	Interval DP	Matrix Chain Multiplication, Burst Balloons
+16	State-machine DP	Best Time to Buy and Sell Stock
