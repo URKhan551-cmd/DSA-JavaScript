@@ -1,0 +1,10 @@
+1. Recognize whether it is a DP problem.
+2. Identify the underlying pattern.
+3. Define the state correctly.
+4. Derive the recurrence (transition).
+5. Decide between recursion, memoization, tabulation, and space optimization.
+6. Analyze time and space complexity.
+7. Implement it in JavaScript and C++.
+8. Explain why the algorithm works, not just how to write it.
+
+  
