@@ -49,3 +49,19 @@ function fibWithStats(n) {
         }
 
         calculations++;
+memo[n] =
+            solve(n - 1) + solve(n - 2);
+
+        return memo[n];
+    }
+
+    const result = solve(n);
+
+    return {
+        result,
+        calculations,
+        cacheHits
+    };
+}
+
+console.log(fibWithStats(10));
