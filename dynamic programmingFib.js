@@ -31,3 +31,21 @@ function fib(n, memo = {}) {
 
 console.log(fib(5));  // 5
 console.log(fib(40)); // 102334155
+
+
+e can add a counter.
+
+function fibWithStats(n) {
+    const memo = {};
+    let calculations = 0;
+    let cacheHits = 0;
+
+    function solve(n) {
+        if (n <= 1) return n;
+
+        if (memo[n] !== undefined) {
+            cacheHits++;
+            return memo[n];
+        }
+
+        calculations++;
