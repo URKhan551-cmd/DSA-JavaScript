@@ -8,3 +8,26 @@ function fib(n) {
 }
 
 console.log(fib(5)); // 5
+
+
+// The recursive algorithm has many function calls, but those calls may represent a much smaller number of unique subproblems.
+
+// This distinction is the foundation of DP optimization
+function fib(n, memo = {}) {
+    if (n <= 1) {
+        return n;
+    }
+
+    if (memo[n] !== undefined) {
+        return memo[n];
+    }
+
+    memo[n] =
+        fib(n - 1, memo) +
+        fib(n - 2, memo);
+
+    return memo[n];
+}
+
+console.log(fib(5));  // 5
+console.log(fib(40)); // 102334155
