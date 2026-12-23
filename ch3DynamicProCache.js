@@ -77,3 +77,38 @@ console.log(fibWithStats(10));
     cacheHits: 7
 }
 
+// There are nine non-base states calculated once each, and seven subsequent cache hits.
+// This is how we can measure whether caching is actually removing repeated work.
+
+// . C++ implementation
+// Let's implement the same approach using unordered_map.
+
+
+#include <iostream>
+#include <unordered_map>
+using namespace std;
+
+int fib(int n, unordered_map<int, int>& memo) {
+    if (n <= 1) {
+        return n;
+    }
+
+    if (memo.count(n)) {
+        return memo[n];
+    }
+
+    memo[n] =
+        fib(n - 1, memo) +
+        fib(n - 2, memo);
+
+    return memo[n];
+}
+
+int main() {
+    unordered_map<int, int> memo;
+
+    cout << fib(10, memo) << endl; // 55
+
+    return 0;
+}
+
