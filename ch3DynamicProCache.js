@@ -1,0 +1,15 @@
+// Engineering insight: The problem isn't that Fibonacci has millions of unique calculations. 
+// The problem is that the recursive execution strategy repeatedly explores the same dependencies
+
+// This is where I want you to develop a deeper mental model.
+// A recursion tree shows every function call.
+// But a DP problem can often be represented as a directed graph of unique states.
+
+// Now imagine merging all nodes that represent the same input.
+// Instead of having multiple copies of fib(3), we keep one node representing that state.
+
+// This is the idea behind bottom-up tabulation.
+// The deeper insight: Memoization and tabulation are two ways of evaluating the same dependency graph.
+// Memoization follows the graph from the requested state toward its dependencies.
+// Tabulation follows an order in which dependencies are already available.
+
