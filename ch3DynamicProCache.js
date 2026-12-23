@@ -13,3 +13,24 @@
 // Memoization follows the graph from the requested state toward its dependencies.
 // Tabulation follows an order in which dependencies are already available.
 
+// MEMOIZATION: 
+
+function fib(n, memo = {}) {
+    if (n <= 1) {
+        return n;
+    }
+
+    if (memo[n] !== undefined) {
+        return memo[n];
+    }
+
+    memo[n] =
+        fib(n - 1, memo) +
+        fib(n - 2, memo);
+
+    return memo[n];
+}
+
+console.log(fib(5));  // 5
+console.log(fib(40)); // 102334155
+
