@@ -18,6 +18,20 @@ function minCodyStairs(cost){
 // memoization 
 function minCostStairsMemo(cost){
  const n = cost.length;
- const memo = Array.from(n).fill(0);
+ const memo = new Array.fill(-1);
+
+ function solve(i){
+  if(i>=n){
+    return 0;
+  }
+if(memo[i] !== -1){
+return memo[i];
+}
+
+  const solve1 = solve(i+1);
+  const solve= solve(i+2);
+
+  memo[i] = cost[i] + Math.min(solve1, solve2p)
+ }
  
 }
