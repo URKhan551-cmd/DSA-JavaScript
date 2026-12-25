@@ -14,3 +14,10 @@ function minCodyStairs(cost){
 
   return Math.min(solve(0), solve(1));
 }
+
+// memoization 
+function minCostStairsMemo(cost){
+ const n = cost.length;
+ const memo = Array.from(n).fill(0);
+ 
+}
