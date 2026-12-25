@@ -31,7 +31,10 @@ return memo[i];
   const solve1 = solve(i+1);
   const solve= solve(i+2);
 
-  memo[i] = cost[i] + Math.min(solve1, solve2p)
+  
+  memo[i] = cost[i] + Math.min(solve1, solve2p);
+  return memo[i];
  }
- 
+
+ return Math.min(solve(0), solve(1));
 }
