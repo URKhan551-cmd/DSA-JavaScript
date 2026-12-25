@@ -38,3 +38,18 @@ return memo[i];
 
  return Math.min(solve(0), solve(1));
 }
+
+
+
+
+// tabulation 
+function minCostStairsTabu(cost){
+ const n = cost.length;
+ const dp = new Array(n + 2).fill(0);
+
+ for(let i = n-1; i>=0; i--){
+
+  dp[i] = cost[i] + Math.min(dp[i+1], dp[i+2])
+ }
+ return Math.min(dp[0], dp[1]);
+}
