@@ -53,3 +53,26 @@ function minCostStairsTabu(cost){
  }
  return Math.min(dp[0], dp[1]);
 }
+
+
+
+// Space Optimization 
+
+function minCostClimbingStairs(cost) {
+    const n = cost.length;
+
+    let next1 = 0;
+    let next2 = 0;
+
+    for (let i = n - 1; i >= 0; i--) {
+        const current = cost[i] + Math.min(
+            next1,
+            next2
+        );
+
+        next2 = next1;
+        next1 = current;
+    }
+
+    return Math.min(next1, next2);
+}
