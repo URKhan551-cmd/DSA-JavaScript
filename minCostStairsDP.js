@@ -11,7 +11,7 @@ function minCodyStairs(cost){
 
   return  cost[i] + Math.min(step1, step2);
   }
-
+ 
   return Math.min(solve(0), solve(1));
 }
 
@@ -76,3 +76,16 @@ function minCostClimbingStairs(cost) {
 
     return Math.min(next1, next2);
 }
+
+
+console.log(minCostClimbingStairs([10, 15])); 
+// 10
+
+console.log(minCostClimbingStairs([1, 100, 1, 1, 1, 100, 1, 1, 100, 1]));
+// 6
+
+console.log(minCostClimbingStairs([0, 0, 0]));
+// 0
+
+console.log(minCostClimbingStairs([10, 15, 20]));
+// 15
