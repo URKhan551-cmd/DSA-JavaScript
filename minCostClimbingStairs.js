@@ -100,3 +100,39 @@ function spaceOptimized (cost){
 
   return prev1;
 }
+
+
+
+// This is the deeper idea:
+
+// A DP recurrence creates dependencies between states. Tabulation must calculate states in an order that respects those dependencies.
+
+// You can think of the states as a directed acyclic graph (DAG):
+
+// Conceptual dependency illustration: later states depend on earlier states. The loop must respect these dependencies.
+// In graph terminology, a valid computation order is a topological ordering of the dependency graph.
+// This is why bottom-up DP is closely related to graph algorithms: we are processing states in an order that guarantees their prerequisites are ready.
+
+// Q1:: If dp[i] depends on dp[i-1] and dp[i-2], which direction should we normally calculate the states?
+// From larger indices to smaller indices
+// From smaller indices to larger indices
+// Random order
+// Correct
+// The dependencies must already be calculated before we calculate dp[i].
+
+
+// Q2:: In 0/1 Knapsack, why do we iterate capacity backward?
+// To reduce the number of iterations
+// To prevent using the same item multiple times
+// Because JavaScript requires it
+// Correct
+// Backward iteration ensures the current item cannot reuse a state updated by that same item.
+
+// What is the biggest difference between memoization and tabulation?
+// Memoization uses arrays; tabulation uses objects
+// Memoization is recursive; tabulation builds answers iteratively
+// Tabulation always uses less memory
+// Correct
+// Top-down memoization starts from the target and discovers dependencies. Bottom-up tabulation schedules states iteratively.
+
+
